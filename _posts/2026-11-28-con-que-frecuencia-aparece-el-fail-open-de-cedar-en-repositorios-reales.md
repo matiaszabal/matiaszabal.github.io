@@ -1,9 +1,10 @@
 ---
 layout: post
 title: "¿Con qué frecuencia aparece el fail-open de Cedar en repositorios reales?"
-date: 2026-12-08 05:30:00 -0300
+date: 2026-11-28 09:00:00 -0300
 description: "Una auditoría de 78 repositorios para estimar cuánto se repite un patrón de políticas que falla abierto, y por qué corregí mis propias cifras a la baja."
 thumbnail: /assets/img/con-que-frecuencia-aparece-el-fail-open-de-cedar-en-repositorios-reales/thumb.jpg
+og_image: /assets/img/con-que-frecuencia-aparece-el-fail-open-de-cedar-en-repositorios-reales/thumb.jpg
 ---
 
 Encontré un patrón en políticas Cedar que **falla abierto**: una condición con el operador `in` sobre un valor de texto produce un error de tipos, la prohibición se descarta y un permiso condicional dispara. Después de verlo en dos políticas, la pregunta natural fue: ¿qué tan común es? No nombro los repositorios que lo tienen.

@@ -1,9 +1,10 @@
 ---
 layout: post
 title: "FunctionTool, AgentTool y MCP: tres formas de darle herramientas a un agente en ADK"
-date: 2026-12-03 05:30:00 -0300
+date: 2026-11-24 09:00:00 -0300
 description: "Qué cambia (y qué no) entre pasar una función, envolver un agente o conectar un servidor MCP, con una corrección que hice a mis propias notas."
 thumbnail: /assets/img/functiontool-agenttool-y-mcp-tres-formas-de-darle-herramientas-a-un-agente/thumb.jpg
+og_image: /assets/img/functiontool-agenttool-y-mcp-tres-formas-de-darle-herramientas-a-un-agente/thumb.jpg
 ---
 
 En ADK hay tres maneras habituales de darle una capacidad a un agente, y las tres terminan en la misma lista `tools=[...]`. Cambian el origen de la capacidad y dónde vive la lógica.

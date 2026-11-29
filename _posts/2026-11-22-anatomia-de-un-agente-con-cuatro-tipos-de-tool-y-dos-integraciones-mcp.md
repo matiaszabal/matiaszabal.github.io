@@ -1,9 +1,10 @@
 ---
 layout: post
 title: "Anatomía de un agente con cuatro tipos de tool y dos integraciones MCP"
-date: 2026-11-30 05:30:00 -0300
+date: 2026-11-22 09:00:00 -0300
 description: "Un agente de soporte de ejemplo de google/adk-samples que mezcla funciones nativas, AgentTool, LangChain, MCP Toolbox y GitHub MCP, y por qué no necesita múltiples agentes."
 thumbnail: /assets/img/anatomia-de-un-agente-con-cuatro-tipos-de-tool-y-dos-integraciones-mcp/thumb.jpg
+og_image: /assets/img/anatomia-de-un-agente-con-cuatro-tipos-de-tool-y-dos-integraciones-mcp/thumb.jpg
 ---
 
 El *Software Bug Assistant* del repositorio `google/adk-samples` es un agente de soporte de IT para una empresa ficticia de cafeteras. Triagea, busca, crea y actualiza tickets de bugs y complementa su base interna con búsqueda web. Lo uso en el Módulo 4 del curso porque, siendo **un solo agente sin jerarquía**, combina cuatro tipos de herramienta distintos.

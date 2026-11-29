@@ -1,9 +1,10 @@
 ---
 layout: post
 title: "Qué encontré al escanear siete servidores MCP públicos"
-date: 2026-12-02 05:30:00 -0300
+date: 2026-11-23 18:00:00 -0300
 description: "Un escaneo estático de siete repositorios, qué encontró, qué no puede decir y por qué una corrección tras un aviso externo no es lo mismo que un control continuo."
 thumbnail: /assets/img/que-encontre-al-escanear-siete-servidores-mcp-publicos/thumb.jpg
+og_image: /assets/img/que-encontre-al-escanear-siete-servidores-mcp-publicos/thumb.jpg
 ---
 
 El 3 de septiembre de 2026 hice un primer escaneo de **siete repositorios públicos de servidores MCP**: uno de referencia oficial y seis comunitarios o de terceros. No nombro a los proyectos comunitarios: el objetivo es entender el método y sus límites, no señalar a nadie.

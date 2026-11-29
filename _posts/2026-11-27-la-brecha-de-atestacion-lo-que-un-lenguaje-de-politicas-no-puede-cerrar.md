@@ -1,9 +1,10 @@
 ---
 layout: post
 title: "La brecha de atestación: lo que un lenguaje de políticas no puede cerrar"
-date: 2026-12-06 05:30:00 -0300
+date: 2026-11-27 09:00:00 -0300
 description: "Por qué una parte del riesgo de autorización no se arregla escribiendo mejores políticas sino verificando de dónde vienen los atributos sobre los que la política razona."
 thumbnail: /assets/img/la-brecha-de-atestacion-lo-que-un-lenguaje-de-politicas-no-puede-cerrar/thumb.jpg
+og_image: /assets/img/la-brecha-de-atestacion-lo-que-un-lenguaje-de-politicas-no-puede-cerrar/thumb.jpg
 ---
 
 Una política de autorización decide a partir de **atributos**: quién es el solicitante, qué rol dice tener, a qué recurso apunta. La política puede ser impecable y aun así fallar, si nadie verifica que esos atributos sean verdaderos. A esa parte del riesgo la llamé **brecha de atestación**.

@@ -1,9 +1,11 @@
 ---
 layout: post
 title: "Cuando la capa de enforcement falla abierta: dos bugs y cero enforcement"
-date: 2026-12-07 05:30:00 -0300
+date: 2026-11-27 18:00:00 -0300
 description: "Un caso donde la política era correcta pero la capa que debía aplicarla permitía todo, y qué enseña sobre diseñar para que un error signifique denegar."
 thumbnail: /assets/img/cuando-la-capa-de-enforcement-falla-abierta-dos-bugs-y-cero-enforcement/thumb.jpg
+og_image: /assets/img/cuando-la-capa-de-enforcement-falla-abierta-dos-bugs-y-cero-enforcement/og.jpg
+linkedin_text: "Una política Cedar correcta, dos errores de integración y cero enforcement. Lo encontré leyendo el código de una capa que aplica políticas antes de que un asistente de código ejecute una herramienta.\n\nPrimer error: la capa le pasaba la política al motor en un formato que esa versión no aceptaba. La llamada lanzaba una excepción y el bloque que la capturaba devolvía «permitido».\n\nSegundo error: el motor respondía con otra estructura. El resultado no coincidía ni con «allow» ni con «deny», caía en la rama por defecto y esa rama también devolvía «permitido».\n\nLa política daba igual: nunca se aplicaba.\n\nLa regla de diseño es simple de enunciar. En un punto de control, una excepción, una respuesta desconocida o un resultado ambiguo tienen que significar «denegar». Y conviene una prueba que lo verifique: una política que debe denegar y un control que confirme que el motor puede devolver «deny».\n\nNo nombro el paquete porque no confirmé que se haya avisado a sus autores. Lo importante es el patrón.\n\n¿Tus capas de enforcement tienen una prueba que demuestre que pueden denegar?\n\n#IAagéntica #Ciberseguridad"
 ---
 
 Escribir una buena política no sirve si la capa que la aplica permite todo cuando algo sale mal. Analicé un caso real de esa clase en un paquete que aplica políticas Cedar antes de que un asistente de código ejecute una herramienta. **No nombro el paquete ni el plugin que lo usa**, porque no confirmé que se haya avisado a sus autores. Lo importante es el patrón.

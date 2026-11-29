@@ -1,9 +1,10 @@
 ---
 layout: post
 title: "Cómo probar un servidor MCP sin un LLM en el medio"
-date: 2026-12-04 05:30:00 -0300
+date: 2026-11-25 09:00:00 -0300
 description: "Un cliente mínimo con el SDK de MCP para verificar el handshake, el listado de herramientas, una llamada y la validación del esquema, sin credenciales ni red."
 thumbnail: /assets/img/como-probar-un-servidor-mcp-sin-un-llm-en-el-medio/thumb.jpg
+og_image: /assets/img/como-probar-un-servidor-mcp-sin-un-llm-en-el-medio/thumb.jpg
 ---
 
 Cuando un agente falla al usar una herramienta MCP, hay dos sospechosos: el modelo o el servidor. Probar el servidor de forma aislada descarta uno. Para eso alcanza un cliente mínimo, sin LLM, sin credenciales y sin red.

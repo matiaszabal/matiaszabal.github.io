@@ -1,9 +1,10 @@
 ---
 layout: post
 title: "Dos métodos, una misma estructura de riesgo en servidores MCP"
-date: 2026-12-05 05:30:00 -0300
+date: 2026-11-26 18:00:00 -0300
 description: "Cuando una taxonomía derivada del lenguaje de políticas y otra derivada de auditar repositorios coinciden en el centro y divergen en los bordes."
 thumbnail: /assets/img/dos-metodos-una-misma-estructura-de-riesgo-en-servidores-mcp/thumb.jpg
+og_image: /assets/img/dos-metodos-una-misma-estructura-de-riesgo-en-servidores-mcp/thumb.jpg
 ---
 
 En mi trabajo sobre seguridad de MCP hay dos taxonomías de riesgo construidas **por métodos opuestos y de forma independiente**. Compararlas sirve más por lo que no coincide que por lo que coincide.
