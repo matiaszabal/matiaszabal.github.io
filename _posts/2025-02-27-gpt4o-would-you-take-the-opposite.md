@@ -1,4 +1,6 @@
 ---
+published: false
+linkedin: false
 layout: post
 title: "gpt4o: \"Would you take the opposite bet?\""
 date: 2025-02-27 19:30:25 -0300

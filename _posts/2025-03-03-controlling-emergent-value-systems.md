@@ -1,4 +1,6 @@
 ---
+published: false
+linkedin: false
 layout: post
 title: "Controlling Emergent Value Systems in AI: Key Takeaways from “Utility Engineering”"
 date: 2025-03-03 09:33:32 -0300

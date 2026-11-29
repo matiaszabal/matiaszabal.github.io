@@ -3,7 +3,7 @@ layout: page
 permalink: /repositories/
 title: repos
 description: Todo mi código y material público en GitHub.
-nav: true
+nav: false
 nav_order: 4
 ---
 {% assign own = site.data.repos.repos | where: "fork", false %}

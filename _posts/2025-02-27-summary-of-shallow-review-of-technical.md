@@ -1,4 +1,6 @@
 ---
+published: false
+linkedin: false
 layout: post
 title: "Summary of Shallow Review of Technical AI Safety, 2024 (LessWrong)"
 date: 2025-02-27 09:22:45 -0300

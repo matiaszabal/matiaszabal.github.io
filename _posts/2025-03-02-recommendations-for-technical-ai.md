@@ -1,4 +1,6 @@
 ---
+published: false
+linkedin: false
 layout: post
 title: "Recommendations for Technical AI Safety Research Directions"
 date: 2025-03-02 08:59:17 -0300

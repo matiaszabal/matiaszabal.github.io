@@ -1,4 +1,6 @@
 ---
+published: false
+linkedin: false
 layout: post
 title: "AI Control"
 date: 2025-03-26 00:03:15 -0300

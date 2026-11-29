@@ -55,7 +55,8 @@ token (cada 60 días) y detalles: `.linkedin/README.md`.
 ## Reglas
 
 - Idioma: español, con tildes correctas.
-- No incluir datos de clientes ni de empleadores actuales o anteriores, ni material confidencial.
+- No incluir datos de clientes ni de empleadores actuales o anteriores, ni material confidencial. Excepción pedida por
+  Matías: en "sobre mí" se nombran sus empleadores anteriores y sus roles (como en su CV); los clientes actuales nunca.
 - Si un post contiene `{{` o `{%` (código, plantillas), envolver ese fragmento en `{% raw %}...{% endraw %}`.
 - Posts con `tags:` y `description:` en el front matter: la portada y el blog los muestran.
 - Vista previa local: `docker compose up` y abrir http://localhost:8080

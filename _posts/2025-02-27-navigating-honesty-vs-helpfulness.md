@@ -1,4 +1,6 @@
 ---
+published: false
+linkedin: false
 layout: post
 title: "Navigating Honesty vs. Helpfulness in LLMs: Key Insights from Liu et al. (2024)"
 date: 2025-02-27 15:37:09 -0300

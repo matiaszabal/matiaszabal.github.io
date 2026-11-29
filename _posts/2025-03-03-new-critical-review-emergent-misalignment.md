@@ -1,4 +1,6 @@
 ---
+published: false
+linkedin: false
 layout: post
 title: "New Critical Review: Emergent Misalignment in LLMs"
 date: 2025-03-03 20:55:04 -0300

@@ -1,4 +1,6 @@
 ---
+published: false
+linkedin: false
 layout: post
 title: "Control Evaluation in AI Safety"
 date: 2025-02-27 05:47:15 -0300

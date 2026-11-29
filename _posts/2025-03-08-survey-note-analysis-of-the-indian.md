@@ -1,4 +1,6 @@
 ---
+published: false
+linkedin: false
 layout: post
 title: "Survey Note: Analysis of the Indian AI Competency Framework and Its Adaptation to Argentina and Latin America"
 date: 2025-03-08 04:46:08 -0300
